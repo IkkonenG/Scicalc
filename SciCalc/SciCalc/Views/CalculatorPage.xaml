@@ -241,6 +241,126 @@
             Text=")"
             Command="{Binding RegionOperatorCommand}"
             CommandParameter=")"/>
+        
+                <!-- ===== BOTTOM PANEL START ===== -->
+
+        <!-- 7 8 9 -->
+        <Button Grid.Row="6" Grid.Column="0"
+                Text="7"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="7"/>
+
+        <Button Grid.Row="6" Grid.Column="1"
+                Text="8"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="8"/>
+
+        <Button Grid.Row="6" Grid.Column="2"
+                Text="9"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="9"/>
+
+        <Button Grid.Row="6" Grid.Column="3" Grid.ColumnSpan="2"
+                Text="AC"
+                Style="{StaticResource OperatorButtonStyle}"
+                Command="{Binding ResetCommand}"/>
+
+        <!-- 4 5 6 -->
+        <Button Grid.Row="7" Grid.Column="0"
+                Text="4"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="4"/>
+
+        <Button Grid.Row="7" Grid.Column="1"
+                Text="5"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="5"/>
+
+        <Button Grid.Row="7" Grid.Column="2"
+                Text="6"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="6"/>
+
+        <Button Grid.Row="7" Grid.Column="3"
+                Text="×"
+                Style="{StaticResource OperatorButtonStyle}"
+                Command="{Binding MathOperatorCommand}"
+                CommandParameter="×"/>
+
+        <Button Grid.Row="7" Grid.Column="4"
+                Text="÷"
+                Style="{StaticResource OperatorButtonStyle}"
+                Command="{Binding MathOperatorCommand}"
+                CommandParameter="÷"/>
+
+        <!-- 1 2 3 -->
+        <Button Grid.Row="8" Grid.Column="0"
+                Text="1"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="1"/>
+
+        <Button Grid.Row="8" Grid.Column="1"
+                Text="2"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="2"/>
+
+        <Button Grid.Row="8" Grid.Column="2"
+                Text="3"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="3"/>
+
+        <Button Grid.Row="8" Grid.Column="3"
+                Text="+"
+                Style="{StaticResource OperatorButtonStyle}"
+                Command="{Binding MathOperatorCommand}"
+                CommandParameter="+"/>
+
+        <Button Grid.Row="8" Grid.Column="4"
+                Text="-"
+                Style="{StaticResource OperatorButtonStyle}"
+                Command="{Binding MathOperatorCommand}"
+                CommandParameter="-"/>
+
+        <!-- 0 . ⌫ = -->
+        <Button Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="2"
+                Text="0"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="0"/>
+
+        <Button Grid.Row="9" Grid.Column="2"
+                Text="."
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding NumberInputCommand}"
+                CommandParameter="."/>
+
+        <Button Grid.Row="9" Grid.Column="3"
+                Text="⌫"
+                Style="{StaticResource NumberButtonStyle}"
+                Command="{Binding BackspaceCommand}"/>
+
+        <Button Grid.Row="9" Grid.Column="4"
+                Text="="
+                Style="{StaticResource OperatorButtonStyle}"
+                Command="{Binding CalculateCommand}"/>
+
+        <!-- ===== BOTTOM PANEL END ===== -->
+        
+        
+        
+        
+        
+        
+        
     </Grid>
 
 </ContentPage>
